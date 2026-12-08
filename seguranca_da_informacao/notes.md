@@ -89,4 +89,79 @@ Antispam: black-lists/DNSBL, listas cinzas (rejeição temporária via SMTP), fi
 
 Premissas: usar antivírus de fabricante conhecido (evitar scareware), não instalar dois antivírus, manter atualizado, iniciar com o sistema e agendar varreduras completas.
 
+-------------------------------------------------------------------------------------------------------------------------
+
+Ferramenta para acompanhar tráfego de dados
+
+Wireshark
+
+Na internet existem sites para tipos de senha mais comuns, pode se usar desse método para evitar criar uma senha parecida com isso.
+
+Tabela para consultas no wireshark
+
+| Nível | Sigla | Significado | Para que serve |
+|---|---|---|---|
+| Muito comum | TCP | Transmission Control Protocol | Conexão confiável entre aplicações, com confirmação e reenvio |
+| Muito comum | UDP | User Datagram Protocol | Transporte rápido, sem confirmação (vídeo, voz, jogos) |
+| Muito comum | IP / IPv4 / IPv6 | Internet Protocol | Endereçamento e roteamento dos pacotes |
+| Muito comum | DNS | Domain Name System | Traduz nomes de sites em endereços IP |
+| Muito comum | TLS / TLSv1.2 / TLSv1.3 | Transport Layer Security | Criptografia do tráfego (HTTPS) |
+| Muito comum | HTTP | Hypertext Transfer Protocol | Navegação web sem criptografia |
+| Muito comum | QUIC | Quick UDP Internet Connections | Transporte moderno sobre UDP, usado por HTTP/3 |
+| Muito comum | ARP | Address Resolution Protocol | Descobre o MAC a partir do IP na rede local |
+| Muito comum | ICMP / ICMPv6 | Internet Control Message Protocol | Diagnóstico e erros (ping, traceroute) |
+| Muito comum | DHCP | Dynamic Host Configuration Protocol | Distribui IP, gateway e DNS automaticamente |
+| Comum | HTTP2 / HTTP3 | HTTP versão 2 e 3 | Web moderna, multiplexada e mais rápida |
+| Comum | SSL | Secure Sockets Layer | Antecessor do TLS, hoje inseguro |
+| Comum | NTP | Network Time Protocol | Sincroniza o relógio dos dispositivos |
+| Comum | MDNS | Multicast DNS | Descoberta de nomes e serviços na rede local |
+| Comum | LLMNR | Link-Local Multicast Name Resolution | Resolução de nomes local no Windows |
+| Comum | SSDP | Simple Service Discovery Protocol | Descoberta de dispositivos UPnP (TVs, impressoras) |
+| Comum | IGMP | Internet Group Management Protocol | Gerencia grupos multicast |
+| Comum | STP | Spanning Tree Protocol | Evita loops em switches |
+| Comum | LLDP / CDP | Link Layer Discovery / Cisco Discovery Protocol | Switches e equipamentos anunciam informações aos vizinhos |
+| Comum | SSH | Secure Shell | Acesso remoto seguro a terminais |
+| Comum | SMB / SMB2 | Server Message Block | Compartilhamento de arquivos e impressoras no Windows |
+| Comum | NBNS | NetBIOS Name Service | Resolução de nomes NetBIOS no Windows antigo |
+| Comum | 802.11 | Wi-Fi (IEEE 802.11) | Quadros da rede sem fio |
+| Intermediário | FTP / FTP-DATA | File Transfer Protocol | Transferência de arquivos, sem criptografia |
+| Intermediário | SMTP | Simple Mail Transfer Protocol | Envio de e-mail |
+| Intermediário | POP3 / IMAP | Post Office Protocol / Internet Message Access Protocol | Recebimento de e-mail |
+| Intermediário | Telnet | Telnet | Acesso remoto sem criptografia |
+| Intermediário | RDP | Remote Desktop Protocol | Área de trabalho remota do Windows |
+| Intermediário | SNMP | Simple Network Management Protocol | Monitoramento de equipamentos de rede |
+| Intermediário | Syslog | System Logging | Envio de logs para servidor central |
+| Intermediário | LDAP | Lightweight Directory Access Protocol | Consulta a diretórios (Active Directory) |
+| Intermediário | Kerberos | Kerberos | Autenticação em domínios Windows |
+| Intermediário | RTP / RTCP | Real-time Transport (Control) Protocol | Áudio e vídeo em tempo real |
+| Intermediário | SIP | Session Initiation Protocol | Sinalização de chamadas VoIP |
+| Intermediário | DTLS | Datagram TLS | TLS sobre UDP (WebRTC, VPN) |
+| Intermediário | TFTP | Trivial File Transfer Protocol | Transferência simples de arquivos (boot, firmware) |
+| Intermediário | VRRP / HSRP | Virtual / Hot Standby Router Protocol | Redundância de gateway |
+| Intermediário | OSPF / BGP / RIP | Protocolos de roteamento | Roteadores trocam rotas entre si |
+| Intermediário | PPP / PPPoE | Point-to-Point Protocol (over Ethernet) | Conexão discada ou de provedor |
+| Intermediário | VLAN (802.1Q) | Virtual LAN | Separa redes logicamente no switch |
+| Intermediário | GRE / IPsec / ESP / ISAKMP | Túneis e VPN | Tunelamento e criptografia entre redes |
+| Raro | RADIUS / TACACS+ | Autenticação centralizada | Controle de acesso a Wi-Fi e equipamentos |
+| Raro | Modbus / DNP3 / S7comm | Protocolos industriais | Comunicação com CLPs e automação |
+| Raro | MQTT / CoAP | Protocolos de IoT | Mensagens leves para sensores |
+| Raro | RTSP | Real Time Streaming Protocol | Controle de streaming (câmeras IP) |
+| Raro | NFS | Network File System | Compartilhamento de arquivos no Linux |
+| Raro | iSCSI | Internet SCSI | Armazenamento em bloco pela rede |
+| Raro | SCTP | Stream Control Transmission Protocol | Transporte usado em telecom |
+| Raro | VXLAN / MPLS | Encapsulamento e rotulagem | Redes de datacenter e operadoras |
+| Raro | Bluetooth / USB | Captura de outras interfaces | Tráfego de dispositivos locais |
+| Raro | TDS / MySQL / PGSQL | Protocolos de banco de dados | Consultas a SQL Server, MySQL e PostgreSQL |
+
+-----------------------------------------------------------------------------------------------------------------------
+
+
+
+
+
+
+
+
+
+
 

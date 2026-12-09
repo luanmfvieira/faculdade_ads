@@ -155,6 +155,68 @@ Tabela para consultas no wireshark
 
 -----------------------------------------------------------------------------------------------------------------------
 
+Sniffing (Sniffing de Rede)
+É a prática de monitorar e capturar todos os pacotes de dados que passam por uma rede, usando um software ou dispositivo. Pense nisso como "escutar" o tráfego da rede. Embora possa ser usado legitimamente para diagnosticar problemas, em mãos maliciosas serve para roubar informações sensíveis, como senhas e dados financeiros, que trafegam sem criptografia .
+
+Cross-Site Scripting (XSS)
+É um tipo de ataque de injeção onde um invasor consegue inserir um script malicioso (geralmente JavaScript) em uma página web confiável. Quando outra pessoa visita essa página, o script é executado no navegador da vítima sem que ela saiba. Isso permite que o atacante roube cookies de sessão, redirecione a vítima para sites falsos ou realize ações em nome dela .
+
+
+Métodos de segurança ao criar um site (No caso do uso de frameworks confirmar se já vem com tudo, se não houver, inserir manualmente    )
+1. Nunca confie no que o usuário digita. Valide e escape tudo antes de mostrar na página, para o código não ser executado.
+2. Cookies de sessão com HttpOnly e Secure, para script não ler e para só trafegarem por HTTPS.
+3. Use HTTPS no site inteiro, para evitar o sniffing.
+4. Use consultas parametrizadas no banco de dados, para evitar SQL injection.
+5. Configure o Content Security Policy, que limita de onde os scripts podem rodar.
+6. Mantenha tudo atualizado e, se puder, coloque um WAF na frente.
+
+-----------------------------------------------------------------------------------------------------------------------
+Certificados digitais e sessões
+
+Certificados de servidor usam chave pública e assinatura de uma Autoridade de Certificação (CA) para comprovar a identidade de um site (HTTPS). Quando um certificado é revogado, seu número serial entra na lista de revogação da CA.
+
+Sessões guardam informações do visitante entre páginas (ex.: carrinho, login). São dados sensíveis, e o roubo de sessão (session hijacking) permite ao invasor agir como o usuário.
+
+Cookies armazenam dados no cliente e retornam ao servidor, mas trafegam sem criptografia no HTTP — por isso o flag de segurança exige HTTPS.
+
+Ataques a clientes
+
+Sequestro de sessão: invasor intercepta e assume uma sessão legítima (por forçar, roubar ou calcular o ID).
+
+Phishing: e-mail ou site falso para obter dados confidenciais (ex.: cartão).
+
+Clickjacking: clique do usuário é desviado para uma ação não pretendida.
+
+XSS: injeção de código no site, executado no navegador da vítima — persistente (fica no site) ou não persistente.
+
+CSRF: site malicioso faz o usuário executar comandos em outro site de confiança (oposto ao XSS).
+
+Ataques a servidores
+
+Scripts de servidor: código roda no servidor (ex.: PHP); cliente só vê o HTML resultante.
+
+Inclusão de script vulnerável: RFI (arquivo remoto) e LFI (arquivo local, no próprio servidor da vítima).
+
+Injeção SQL: invasor rompe a interação controlada com o banco de dados para acessá-lo diretamente.
+
+Vulnerabilidades em protocolos TCP/IP
+
+Distribuídos em 5 camadas (aplicação, transporte, rede, enlace, física).
+
+Exemplos por camada: aplicação (HTTP: caching, sequestro de sessão, envenenamento de cookies; DNS: spoofing, envenenamento de cache); transporte (escaneamento de portas, SYN flooding, TCP LAND); rede (força bruta, spoofing, HTTP flooding, clickjacking, DoS, Smurf/Fraggle).
+
+Defesas: criptografia, isolamento físico, filtragem de pacotes, autenticação e firewalls (ex.: IPSec na camada IP, PGP em e-mail).
+
+-----------------------------------------------------------------------------------------------------------------------
+
+    Rootkit: é um malware que altera utilitários do sistema em uso ou do
+sistema operacional. Muitas vezes, esconde arquivos do disco. Rootkits
+são, frequentemente, utilizados para esconder ações maliciosas ou outros
+tipos de malware, como Cavalos de Troia
+
+Site virus total para verificar links ou arquivos (Não mandar com dados pessoais)
+
+    
 
 
 
